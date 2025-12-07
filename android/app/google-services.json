@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "888838126566",
+    "project_id": "mestredasfinancas-d1ae4",
+    "storage_bucket": "mestredasfinancas-d1ae4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:888838126566:android:ea4de6be2e26b1d0667427",
+        "android_client_info": {
+          "package_name": "com.example.flutter_education_application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9bUU6Y3mGrbiJqBEIPEA0kMHGsQYuEc0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:888838126566:android:954facb0331f5788667427",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9bUU6Y3mGrbiJqBEIPEA0kMHGsQYuEc0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
